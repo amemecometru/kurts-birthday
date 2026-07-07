@@ -1,0 +1,6 @@
+{
+  "name": "Kurt's Birthday Constellation",
+  "description": "An interactive, beautiful space-particle constellation animation and firework launcher designed for Uncle Kurt's birthday.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

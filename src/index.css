@@ -1,0 +1,9 @@
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@800&family=Geist+Mono:wght@400;500;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Roboto+Serif:ital,wght@1,100&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-syne: "Syne", sans-serif;
+  --font-mono: "Geist Mono", monospace;
+  --font-serif: "Playfair Display", Georgia, serif;
+}
